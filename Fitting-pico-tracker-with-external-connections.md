@@ -7,4 +7,4 @@ Note: the +ve connection to the ribbon cable isn't required, there is no connect
 ###Top view of a pico-tracker fitted with a programmer & debug connector.
 ![pico-tracker top connection](brd-top-cntr.jpg)
 
-The ribbon cable is standard 50mil pitch (1.27mm) fitted with a 100mil (2.54mm) IDC connector.
+Standard 50mil (1.27mm) pitch ribbon cable soldered to the U$74 pads fitted with a 100mil (2.54mm) IDC connector.
