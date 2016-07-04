@@ -16,7 +16,7 @@ The pico-tracker requires a custom connection to the programmer. The 6 pin 100mi
 
 Table - re-wiring of the Atmel-ICE 6 pin connector for pico-tracker compatibility
 
-![Repurposed 6 pin connector](../ICE-cntr.jpg)
+![Repurposed 6 pin connector](ICE-cntr.jpg)
 
 ## Atmel-ICE software
 Atmel supply their Atmel-studio currently version 7 as their supporting software. This only runs on Windows. Additionally the software mainly expects that the firmware has been developed in this IDE, it provides little  support for externally developed source-code like the pico-tracker firmware.
