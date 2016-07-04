@@ -3,7 +3,7 @@
 
 The connections are standard 100mil sleeved header pins. Red: battery +ve, Black: battery -ve; 1.2V to 1.8V. The battery can be easily connected to the pins along with instrumentation probes if necessary.
 
-Note: the +ve connection to the ribbon cable isn't required, there is no connection to the programmer.
+Note: the +ve connection to the ribbon cable (yellow sleeve) isn't required, there is no connection to the programmer.
 ###Top view of a pico-tracker fitted with a programmer & debug connector.
 ![pico-tracker top connection](brd-top-cntr.jpg)
 
