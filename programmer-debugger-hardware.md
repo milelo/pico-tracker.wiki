@@ -1,0 +1,28 @@
+# Programmer & debugger hardware
+
+The [Atmel-ICE](http://www.atmel.com/webdoc/atmelice/index.html) is currently identified as the most suitable programmer and debugger for the pico-tracker. Available from [Farnell](http://uk.farnell.com/atmel/atatmel-ice-basic/debugger-atmel-arm-avr-basic-kit/dp/2407172?selectedCategoryId=&exaMfpn=true&categoryId=&searchRef=SearchLookAhead&searchView=table&iscrfnonsku=false) and [RS](http://uk.rs-online.com/web/p/products/8112283/?grossPrice=Y&cm_mmc=UK-PLA-_-google-_-PLA_UK_EN_Semiconductors-_-Semiconductor_Development_Kits&mkwid=sLOv24dMp_dc|pcrid|88057061283|pkw||pmt||prd|8112283&gclid=Cj0KEQjw4827BRDJvpbVuKvx-rIBEiQA2_CzsI-0A72fRkTHMCsTBl2-SNxlsZmTw9Fv06SJgQIbuW4aAvgy8P8HAQ).
+
+The pico-tracker requires a custom connection to the programmer. The 100mil berg-type header shell terminating the supplied ICE cable can be rewired to simplify connection to the pico-tracker to the devices SAM connector.
+
+| U$74	| Signal	| SAM
+|-------|-----------|-----
+| 1		| GND		| 3
+| 2		| EXTRESET	| 10 | splice new pin into cable
+| 3		| 1.8V out	| 1
+| 4		| SWDIO		| 2
+| 5		| SWDCLK	| 4
+
+## Atmel-ICE software
+Atmel supply their Atmel-studio currently version 7 as their supporting software. This only runs on Windows. Additionaly the software mainly expects that the firmware has been developed in this IDE and is inflexable supporting other source-code like the pico-tracker firmware. 
+
+## Background
+pico-tracker uses the [Atmel SAM D20](http://www.atmel.com/microsite/samd/) microcontroller, an ARM cortex M0 based device.
+
+The proggramming device is primarily needs to support:
+* SWD (Serial Wire Debugger) interface
+* A device voltage of 1.8v (the pico-tracker's internal supply voltage)
+
+The pico tracker documentation references the [blackmagic debug probe](https://github.com/bristol-seds/pico-tracker/blob/master/firmware/README-samd20-gcc-blackmagic.md). This is primarily firmware, it has native hardware but this has [very limited availability](http://1bitsquared.com/products/black-magic-probe) V2 of the hardware is required to support our target voltage. There may be some potential to use this as a low cost programmer debugger by using the firmware on a more general hardware platform. eg [STM32F103C8T6 Cortex-M3 Minimum System Development Board](http://www.ebay.co.uk/itm/STM32F103C8T6-Cortex-M3-Minimum-System-Development-Board-For-Arduino-NEW-TE435-/272234478549?hash=item3f62707bd5:g:DLMAAOSwSWJXQq0~) but this will need further investigation and probably a lot more work on the interfacing and setup.
+
+The ARM core doesn't support the simple ISP (In-system Programming) compatible programmers familiar to users of Arduino microcontrollers.
+
