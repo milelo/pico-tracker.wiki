@@ -14,6 +14,31 @@ If you aren't familiar with Git, [Learn Git and GitHub without any code!](https:
 
 The active project is maintained in [ManchesterSpaceProgramme/pico-tracker](https://github.com/ManchesterSpaceProgramme/pico-tracker) (Master branch)
 
-## [[Hardware]]
+## Programmer debugger hardware
 
-## [[Firmware]]
+A programmer & debugger is required to flash-programme the pico-tracker firmware and assist with its development: 
+
+[[Programmer debugger hardware]]
+
+## Pico-tracker external connections
+
+pico-tracker needs to be fitted with external connections to supply power and connect to the programmer and debugger. Details here: 
+
+[[Fitting pico-tracker with external connections]]
+
+## Building the firmware
+
+The pico-tracker GitHub repository contains the source files for the firmware however this needs to be built to generate the pico.elf flash file: 
+
+[[Build the firmware]] - currently Mac & Linux only.
+
+## Flash programming the firmware
+
+Programme the hardware with pico.elf flash file:
+
+[[Flash programme pico-tracker from Windows]] - current from MS Windows only.
+
+## Editing the firmware
+
+An IDE is required to efficiently edit and debug the firmware 
+
