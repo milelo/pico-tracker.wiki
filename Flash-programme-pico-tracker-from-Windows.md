@@ -24,7 +24,7 @@
 
 ![Tool information](AS7tool-info.png)
   * Select the 'Memories' page
-  * Select the 'Flash' file location
+  * Select the 'Flash' file location of your pico.elf file
   * Click the 'Program' button
 The flash file should write to the pico-tracker and verify...
 
