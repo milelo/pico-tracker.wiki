@@ -28,7 +28,8 @@ The programming device primarily needs to support:
 * SWD (Serial Wire Debugger) interface
 * A device voltage of 1.8v (the pico-tracker's internal supply voltage)
 
+The ARM core doesn't support the simple ISP (In-system Programming) compatible programmers familiar to users of Arduino microcontrollers.
+
 The pico tracker documentation references the [blackmagic debug probe](https://github.com/bristol-seds/pico-tracker/blob/master/firmware/README-samd20-gcc-blackmagic.md). This is primarily firmware, it has native hardware but this has [very limited availability](http://1bitsquared.com/products/black-magic-probe) V2 of the hardware is required to support our target voltage. There may be some potential to use this as a low cost programmer debugger by using the firmware on a more general hardware platform. eg [STM32F103C8T6 Cortex-M3 Minimum System Development Board](http://www.ebay.co.uk/itm/STM32F103C8T6-Cortex-M3-Minimum-System-Development-Board-For-Arduino-NEW-TE435-/272234478549?hash=item3f62707bd5:g:DLMAAOSwSWJXQq0~) but this will need further investigation and probably a lot more work on the interfacing and setup.
 
-The ARM core doesn't support the simple ISP (In-system Programming) compatible programmers familiar to users of Arduino microcontrollers.
 
