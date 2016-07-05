@@ -1,8 +1,16 @@
 ##Prerequisite - install Atmel Studio 7
+
 [Download](http://www.atmel.com/tools/atmelstudio.aspx#download) and install Atmel Studio 7. MS Windows only.
 ##Connect the programmer
+
 ![Programming setup](programming-setup.jpg)
+
+**Note:** 
+* The double AA battery pack is only is only fitted with a single cell supplying ~1.5V
+* Pin 1 from the SAM connector (red wire from the ICE SAM connector) is oriented upwards.
+
 ##Programme pico-tracker
+
 * Start Atmel Studio
 * From the toolbar menu select: 'Tools' > 'Device Programming'
 * In programming window complete the fields:
