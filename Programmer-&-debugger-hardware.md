@@ -16,9 +16,6 @@ Table - re-wiring of the Atmel-ICE 6 pin connector for pico-tracker compatibilit
 
 ![Repurposed 6 pin connector](ICE-cntr.jpg)
 
-## Atmel-ICE software
-Atmel supply their Atmel-studio currently version 7 as their supporting software. This only runs on Windows. Additionally the software mainly expects that the firmware has been developed in this IDE, it provides little  support for externally developed source-code like the pico-tracker firmware.
-
 ## Background
 pico-tracker uses the [Atmel SAM D20](http://www.atmel.com/microsite/samd/) microcontroller, an ARM cortex M0 based device.
 
