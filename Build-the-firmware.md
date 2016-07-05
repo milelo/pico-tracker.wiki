@@ -24,7 +24,7 @@ Change to the pico-tracker directory...
 ```
 Mikes-13-MacBook-Pro:builds Mike$ cd pico-tracker
 ```
-List the tags
+List the tags...
 ```
 Mikes-13-MacBook-Pro:builds Mike$ git tag -l
 help
