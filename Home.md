@@ -38,7 +38,7 @@ Programme the hardware with pico.elf flash file:
 
 [[Flash programme pico-tracker from Windows]] - current from MS Windows only.
 
-## Editing the firmware
+## Editing and debugging the firmware
 
 * [[Editing the firmware using the Eclipse IDE]] - work in progress
 * [[Editing the firmware using Atmel Studio]] (MS Windows only) - not currently supported.
