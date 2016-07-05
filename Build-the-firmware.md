@@ -24,6 +24,14 @@ Change to the pico-tracker directory...
 ```
 Mikes-13-MacBook-Pro:builds Mike$ cd pico-tracker
 ```
+List the tags
+```
+Mikes-13-MacBook-Pro:builds Mike$ git tag -l
+help
+ubseds8
+ubseds9
+ubuseds6
+```
 Switch to the files at the 'ubseds9' tag...
 ```
 Mikes-13-MacBook-Pro:pico-tracker Mike$ git checkout ubseds9
