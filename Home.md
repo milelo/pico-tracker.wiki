@@ -18,7 +18,7 @@ The active project is maintained in [ManchesterSpaceProgramme/pico-tracker](http
 
 A programmer & debugger is required to flash-programme the pico-tracker firmware and assist with its development: 
 
-[[Programmer debugger hardware]]
+[[Programmer & debugger hardware]]
 
 ## Pico-tracker external connections
 
