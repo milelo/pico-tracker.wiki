@@ -29,3 +29,5 @@
 The flash file should write to the pico-tracker and verify...
 
 ![Memories](AS7Memories.png)
+
+  * Cycle the power to the pico-tracker, it should illuminate its indicator led to indicate its initialising.
