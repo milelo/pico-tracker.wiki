@@ -71,5 +71,5 @@ tail: -: No such file or directory
 
 Generating ETAGS...
 ```
-pico.elf has been generated and can be used to flash-programme the hardware!
+**pico.elf** has been generated and can be used to flash-programme the hardware!
 
