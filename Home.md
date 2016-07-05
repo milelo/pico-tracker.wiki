@@ -40,5 +40,6 @@ Programme the hardware with pico.elf flash file:
 
 ## Editing the firmware
 
-An IDE is required to efficiently edit and debug the firmware 
+* [[Editing the firmware using the Eclipse IDE]] - work in progress
+* [[Editing the firmware using atmel studio]] (MS Windows only) - not currently supported.
 
