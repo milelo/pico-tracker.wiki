@@ -11,5 +11,7 @@
 ** Click the 'Apply' button
 ** Click the 'Device signature' 'Read' button
 ** Click the 'Target Voltage' 'Read' button
+
 ![Tool information](AS7tool-info.png)
+
 ![Device information](AS7device-info.png)
