@@ -1,5 +1,3 @@
-# Programmer & debugger hardware
-
 The [Atmel-ICE](http://www.atmel.com/webdoc/atmelice/index.html) is currently identified as the most suitable programmer and debugger for the pico-tracker. Available from [Farnell](http://uk.farnell.com/atmel/atatmel-ice-basic/debugger-atmel-arm-avr-basic-kit/dp/2407172?selectedCategoryId=&exaMfpn=true&categoryId=&searchRef=SearchLookAhead&searchView=table&iscrfnonsku=false) and [RS](http://uk.rs-online.com/web/p/products/8112283/?grossPrice=Y&cm_mmc=UK-PLA-_-google-_-PLA_UK_EN_Semiconductors-_-Semiconductor_Development_Kits&mkwid=sLOv24dMp_dc|pcrid|88057061283|pkw||pmt||prd|8112283&gclid=Cj0KEQjw4827BRDJvpbVuKvx-rIBEiQA2_CzsI-0A72fRkTHMCsTBl2-SNxlsZmTw9Fv06SJgQIbuW4aAvgy8P8HAQ).
 
 The pico-tracker requires a custom connection to the programmer. The 6 pin 100mil berg-type header shell terminating the supplied ICE cable can be rewired to simplify connection of the pico-tracker U$74 pads to the Atmel-ICE SAM connector.
