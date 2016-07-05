@@ -8,8 +8,8 @@
 **Note:** 
 * The double AA battery pack is only is only fitted with a single cell supplying ~1.5V.
 * Pin 1 from the SAM connector (red wire from the ICE SAM connector) is oriented upwards.
-* The ICE red led should light to indicate a USB connection.
-* The ICE green led should light to indicate it has detected power from the target module.
+* The ICE **red** led should light to indicate a **USB connection**.
+* The ICE **green** led should light to indicate it has detected **power from the target module**.
 * The pico-tracker led is likely to be off if it hasn't already been programmed.
 
 ##Programme pico-tracker
