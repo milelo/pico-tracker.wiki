@@ -5,7 +5,7 @@
 **or**
 
 Install the toolchain with a package manager to maintain the installation with the latest version:
-* [[Homebrew - OSX|Toolchain-Homebrew]]
+* [[Installing the toolchain Homebrew - OSX|Installing the toolchain Homebrew]]
 
 ### Build the firmware - currently OSX and Linux only
 Building head currently fails but you can build the firmware at a tag ie at a known release point, change to a suitable directory where you can create a new clone of the pico-tracker repository.
