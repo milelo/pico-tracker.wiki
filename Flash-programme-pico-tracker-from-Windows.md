@@ -8,9 +8,9 @@
 **Note:** 
 * The double AA battery pack is only is only fitted with a single cell supplying ~1.5V.
 * Pin 1 from the SAM connector (red wire from the ICE SAM connector) is oriented upwards.
-* The ICE **red** led should light to indicate a **USB connection**.
-* The ICE **green** led should light to indicate it has detected **power from the target module**.
-* The pico-tracker led is likely to be off if it hasn't already been programmed.
+* The ICE **red** LED should light to indicate a **USB connection**.
+* The ICE **green** LED should light to indicate it has detected **power from the target module**.
+* The pico-tracker LED is likely to be off if it hasn't already been programmed.
 
 ##Programme pico-tracker
 
@@ -33,4 +33,4 @@ The flash file should write to the pico-tracker and verify...
 
 ![Memories](AS7Memories.png)
 
-  * Cycle the power to the pico-tracker, it should illuminate its indicator led to indicate its initialising.
+  * Cycle the power to the pico-tracker, it's LED indicator should illuminate to indicate its initialising, it extinguishes when initialisation completes. If initialisation doesn't complete the LED will remain illuminated.
