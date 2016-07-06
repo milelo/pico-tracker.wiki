@@ -3,6 +3,7 @@
 ##Eclipse IDE
 
 about...
+* Windows, Linux and OSX
 
 ###Install Eclipse IDE
 
