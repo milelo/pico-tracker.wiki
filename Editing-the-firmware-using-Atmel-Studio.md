@@ -1,4 +1,4 @@
-**Work in progress**
+**Work in progress** - not currently supported
 
 Atmel supply their Atmel-studio currently version 7 as their supporting software for the Atmel-ICE programmer & debugger. This only runs on Windows. Additionally the software mainly expects that the firmware has been developed in this IDE, it provides little support for externally developed source-code like the pico-tracker firmware.
 
